@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 347 355" role="img" aria-labelledby="title">
+  <title id="title">Project management checklist, chart, and settings</title>
+  <rect x="4" y="4" width="339" height="347" rx="30" fill="#f7f7f7"/>
+  <g stroke="#252426" stroke-width="8" stroke-linejoin="round">
+    <path d="M84 30H35c-12 0-20 9-20 21v275c0 12 9 21 21 21h226c12 0 21-9 21-21V51c0-12-9-21-21-21h-53" fill="#f4eded"/>
+    <path d="M86 18h102v32H86z" fill="#ffc45e"/>
+    <path d="M52 123h42v24H52z" fill="#ff595e"/><path d="M94 109h42v38H94z" fill="#ffdf70"/><path d="M136 92h42v55h-42z" fill="#0ed59a"/><path d="M178 69h42v78h-42z" fill="#31aec9"/>
+    <rect x="49" y="171" width="57" height="57" rx="7" fill="#31aec9"/><path d="m65 198 12 12 25-27" fill="none" stroke-linecap="round"/>
+    <path d="M128 183h93M128 210h50" fill="none" stroke-linecap="round"/>
+    <rect x="49" y="249" width="57" height="57" rx="7" fill="#0ed59a"/><path d="m65 276 12 12 25-27" fill="none" stroke-linecap="round"/>
+    <path d="M128 261h78M128 288h50" fill="none" stroke-linecap="round"/>
+    <path d="M272 187c8 0 14 6 14 14v9c6 2 11 4 16 8l8-5c7-4 15-2 19 5l8 13c4 7 2 15-5 19l-8 5c1 6 1 12 0 18l8 5c7 4 9 13 5 19l-8 14c-4 7-12 9-19 5l-8-5c-5 4-10 6-16 8v9c0 8-6 14-14 14h-15c-8 0-14-6-14-14v-9c-6-2-11-4-16-8l-8 5c-7 4-15 2-19-5l-8-14c-4-6-2-15 5-19l8-5c-1-6-1-12 0-18l-8-5c-7-4-9-12-5-19l8-13c4-7 12-9 19-5l8 5c5-4 10-6 16-8v-9c0-8 6-14 14-14z" fill="#ffdb24"/>
+    <circle cx="264" cy="250" r="27" fill="#e7ebf1"/>
+  </g>
+</svg>
